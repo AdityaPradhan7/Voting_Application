@@ -1,0 +1,199 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0" version="29.2.7">
+  <diagram name="Page-1" id="Vr3_O_moqVa8xpFsCeMz">
+    <mxGraphModel dx="1209" dy="678" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ete8bamCARoGu5_f2gLR-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;Create User&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="348" y="109" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-2" parent="1" style="shape=actor;whiteSpace=wrap;html=1;fontStyle=0;strokeWidth=2;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="80" width="60" x="363" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-3" edge="1" parent="1" source="Ete8bamCARoGu5_f2gLR-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=11;" target="Ete8bamCARoGu5_f2gLR-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-5" edge="1" parent="1" source="Ete8bamCARoGu5_f2gLR-1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=11;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="428" y="249" as="sourcePoint" />
+            <mxPoint x="393" y="229" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;POST /signup&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="115" x="378" y="169" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;User&lt;/font&gt;" vertex="1">
+          <mxGeometry height="25" width="120" x="333" y="318" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;Login User&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="80" x="113" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-12" edge="1" parent="1" source="Ete8bamCARoGu5_f2gLR-9" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=11;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="443" y="287" as="sourcePoint" />
+            <mxPoint x="353" y="292" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;POST /login&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="115" x="216" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;Access Profile&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="693" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;" target="Ete8bamCARoGu5_f2gLR-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="433" y="287" as="sourcePoint" />
+            <mxPoint x="633" y="287" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;GET /profile&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="115" x="543" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;Profile Password Change&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="693" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-19" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;" target="Ete8bamCARoGu5_f2gLR-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="513" y="347" />
+            </Array>
+            <mxPoint x="513" y="288" as="sourcePoint" />
+            <mxPoint x="513" y="277" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;PUT /profile/password&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="145" x="538" y="317" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;Vote&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="80" x="533" y="537" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;Candidate Management&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="95" x="538" y="807" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-23" edge="1" parent="1" source="Ete8bamCARoGu5_f2gLR-8" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ete8bamCARoGu5_f2gLR-21" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="393" y="557" />
+            </Array>
+            <mxPoint x="453" y="477" as="sourcePoint" />
+            <mxPoint x="503" y="427" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-24" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ete8bamCARoGu5_f2gLR-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="393" y="832" />
+            </Array>
+            <mxPoint x="393" y="527" as="sourcePoint" />
+            <mxPoint x="503" y="557" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font style=&quot;font-weight: normal; font-size: 12px;&quot;&gt;Role = &quot;admin&quot;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="145" x="388" y="807" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;List of Candidaes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="855" y="477" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;List of Candidaes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="857" y="542" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;List of Candidaes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="856" y="612" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-34" edge="1" parent="1" source="Ete8bamCARoGu5_f2gLR-21" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ete8bamCARoGu5_f2gLR-31" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="663" y="577" as="sourcePoint" />
+            <mxPoint x="713" y="527" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ete8bamCARoGu5_f2gLR-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="683" y="492" />
+            </Array>
+            <mxPoint x="683" y="557" as="sourcePoint" />
+            <mxPoint x="713" y="527" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-38" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ete8bamCARoGu5_f2gLR-32" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="683" y="627" />
+            </Array>
+            <mxPoint x="683" y="557" as="sourcePoint" />
+            <mxPoint x="713" y="527" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;GET /candidates&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="115" x="702" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;POST /vote/:candidateId&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="697" y="531" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font style=&quot;font-weight: normal; font-size: 12px;&quot;&gt;Role = &quot;voter&quot;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="689.5" y="552" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;GET /vote/count&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="115" x="702" y="602" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;No Role&lt;/span&gt;&amp;nbsp; &lt;font style=&quot;color: light-dark(rgb(235, 0, 0), rgb(237, 237, 237));&quot;&gt;X&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="115" x="702" y="626" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;No Role&lt;/span&gt;&amp;nbsp; &lt;font style=&quot;color: light-dark(rgb(235, 0, 0), rgb(237, 237, 237));&quot;&gt;X&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="115" x="695" y="487" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;Create New Candidaes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="124" x="913" y="753" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;Update existing candidate&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="142" x="913" y="817" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font&gt;Delete a candidate&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="113" x="913" y="888" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-48" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ete8bamCARoGu5_f2gLR-45" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="697" y="768" />
+            </Array>
+            <mxPoint x="697" y="833" as="sourcePoint" />
+            <mxPoint x="727" y="803" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-49" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ete8bamCARoGu5_f2gLR-47" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="697" y="903" />
+            </Array>
+            <mxPoint x="697" y="833" as="sourcePoint" />
+            <mxPoint x="727" y="803" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;POST /candidates&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="115" x="716" y="744" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;PUT /candidates/:candidateId&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="162" x="711" y="807" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font style=&quot;font-weight: normal; font-size: 12px;&quot;&gt;Role = &quot;admin&quot;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="703.5" y="828" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;font&gt;DELETE /candidates/:candidateId&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="177" x="716" y="878" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;span style=&quot;font-size: 12px; font-weight: 400;&quot;&gt;Role = &quot;admin&quot;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="115" x="716" y="902" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=11;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;Role= &quot;admin&quot;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="115" x="709" y="763" as="geometry" />
+        </mxCell>
+        <mxCell id="Ete8bamCARoGu5_f2gLR-56" edge="1" parent="1" source="Ete8bamCARoGu5_f2gLR-22" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="Ete8bamCARoGu5_f2gLR-46" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="553" y="777" as="sourcePoint" />
+            <mxPoint x="603" y="727" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
